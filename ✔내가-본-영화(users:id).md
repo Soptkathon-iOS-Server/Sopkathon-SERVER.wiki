@@ -3,14 +3,7 @@
 | GET | /users/:id | 사용자가 본 영화 정보 출력(메인화면) |
 
 ex) users/qwerty
-### 
-## Request Header
 
-```json
-{
-    "Content-Type": "application/json"
-}
-```
 
 
 #### ㅤ
@@ -36,20 +29,27 @@ ex) users/qwerty
 {
     "status": 200,
     "success": true,
-    "message": "프로필 조회 성공",
     "data": [
-        {
-            "name": "올드보이",
-            "poster": "http://~"
-        },
-        {
-            "name": "공범",
-            "poster": "http://~"
-        },
-        {
-            "name": "해빙",
-            "poster": "http://~"
-        }
+        [
+            {
+                "idx": 1,
+                "name": "test",
+                "content": "test",
+                "summary": "est",
+                "runningtime": 323,
+                "year": 1992
+            }
+        ],
+        [
+            {
+                "idx": 2,
+                "name": "test2",
+                "content": "test2",
+                "summary": "test2",
+                "runningtime": 324,
+                "year": 1993
+            }
+        ]
     ]
 }
 ```
