@@ -1,6 +1,6 @@
 | 메소드 | 경로 | 설명 |
 | :----: | :---: | :---: |
-| GET | /user/profile | 사용자 기본 정보 출력 |
+| GET | /user/mainList | 사용자가 본 영화 정보 출력(메인화면) |
 
 ### 
 ## Request Header
