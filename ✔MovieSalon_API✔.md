@@ -27,5 +27,5 @@
 <br> post : /users/signup	
 <br> post: /users/signin	
 
-*[영화등록](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94%EC%98%81%ED%99%94-%EB%93%B1%EB%A1%9D)
+* [영화등록](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94%EC%98%81%ED%99%94-%EB%93%B1%EB%A1%9D)
 <br> post: /users/:signmovie	
