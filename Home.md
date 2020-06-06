@@ -1,1 +1,1 @@
-Welcome to the Sopkathon-SERVER wiki!
+# [Server](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94MovieSalon_API%E2%9C%94)
