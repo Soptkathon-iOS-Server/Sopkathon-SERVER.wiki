@@ -2,6 +2,7 @@
 | :----: | :---: | :---: |
 | GET | /users/:id | 사용자가 본 영화 정보 출력(메인화면) |
 
+ex) users/qwerty
 ### 
 ## Request Header
 
