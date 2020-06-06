@@ -1,4 +1,8 @@
-✔BASE_URL : 13.209.128.238:3000
+<br>
+
+### ✔BASE_URL : 13.209.128.238:3000
+
+<br>
 
 * [내가 본 영화 조회](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EB%B3%B8-%EC%98%81%ED%99%94(users:id))
 <br> get: /users/:id
