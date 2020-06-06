@@ -15,6 +15,21 @@
 #### ㅤ
 ## Response
 
+### < Response Datatype >
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "프로필 조회 성공",
+    "data" :[
+        {
+            "name": "올드보이",
+            "poster": "http://~"
+        }
+    ]
+}
+```
+
 ### < Success >
 ```json
 {
