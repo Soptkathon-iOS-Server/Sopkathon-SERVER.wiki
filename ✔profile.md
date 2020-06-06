@@ -15,17 +15,6 @@
 #### ㅤ
 ## Response
 
-### < Response Datatype >
-```json
-{
-    "data" :{
-        "account" : STRING,
-        "balance" : STRING
-    }
-}
-```
-
-
 ### < Success >
 ```json
 {
