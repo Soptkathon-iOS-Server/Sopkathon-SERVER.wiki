@@ -23,8 +23,8 @@
     "message": "프로필 조회 성공",
     "data" :[
         {
-            "name": "올드보이",
-            "poster": "http://~"
+            "name": STRING,
+            "poster": STRING
         }
     ]
 }
