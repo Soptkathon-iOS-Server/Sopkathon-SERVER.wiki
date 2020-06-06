@@ -16,12 +16,14 @@ ex) users/qwerty
     "success": true,
     "message": "프로필 조회 성공",
     "data" :[
+          {
                 "idx": INT,
                 "name": STRING,
                 "content": STRING,
                 "summary": STRING,
                 "runningtime": STRING,
                 "year": INT
+          }
     ]
 }
 ```
