@@ -26,3 +26,6 @@
 * [회원가입/로그인](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-&-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 <br> post : /users/signup	
 <br> post: /users/signin	
+
+*[영화등록](https://github.com/Soptkathon-iOS-Server/Sopkathon-SERVER/wiki/%E2%9C%94%EC%98%81%ED%99%94-%EB%93%B1%EB%A1%9D)
+<br> post: /users/:signmovie	
